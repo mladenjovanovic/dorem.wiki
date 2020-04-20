@@ -4,7 +4,7 @@ Welcome to the 'dorem' R-Package wiki! This wiki will house some of the long-for
 
 # Background
 
-There is little use of mathematical FFM's in real world practical sport science environments. This lack of uptake is primarily due to:
+There is little use of mathematical Fitness-Fatigue Models in real world practical sport science environments. This lack of uptake is primarily due to:
 
 1. Narrow visibility of FFM research (computing/mathematical journals)
 2. No rigorous evaluation of model validity due to limited empirical data that has been used to test existing models
