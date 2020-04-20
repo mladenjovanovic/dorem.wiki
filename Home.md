@@ -1,16 +1,21 @@
 # Introduction
 
-Welcome to the 'dorem' R-Package wiki! This wiki will house some of the long-form content including underlying theory, rationale and description of methods used within the construction of the 'dorem' (**DO**se-**RE**sponse **M**odelling) R package.
+Welcome to the 'dorem' R-Package wiki! This wiki will house some of the long-form content including underlying theory, rationale and description of methods used within the construction of the 'dorem' (**DO**se-**RE**sponse **M**odelling) R package. This package is for practitioner and researchers in the sport science and associated fields (strength and conditioning, physiotherapy, kinesiology, physiology).
 
 # Background
 
-Discuss background to the package
--Little use of mathematical FFMs in real world practical environments
--Lack of uptake due to narrow visibility of research (narrative review paper addresses this), lack of simple tools (package addresses this), lack of validity (package designed to address this long term) – The trifecta covered!
--Validation is key, and data often inaccessible in sport science due to competitive nature. We need practitioners help in research to validate these models, but we can’t expect practitioners to deal with implementing highly technical and  complex models on top of their day jobs. We need to meet half way!
--Discuss the framework used to build it and its purpose
--Expandable, open-contribution (someone does something new, add it in, rapid deployment and community testing/feedback)
--Simple to use (single lines of code to implement complex models via various methods)
--Returns readable and interpretable output/model evaluation data + visualizations
--Hardhat is designed to allow us to ‘throw bad models away’ by not reducing the package to being defunct if it turns out models don’t work. We just look at something else!
--Briefly discuss who we want to use the package and its purpose
+There is little use of mathematical FFM's in real world practical sport science environments. This lack of uptake is primarily due to:
+
+1. Narrow visibility of FFM research (computing/mathematical journals)
+2. No rigorous evaluation of model validity due to limited empirical data that has been used to test existing models
+3. A lack of simple tools for practitioners and researchers to implement and test existing models using their own data.
+
+Initially, the idea for an R package to assist with fitting and evaluating Fitness-Fatigue models was conceived during conversations between Mladen Jovanovic, Ben Stephens-Hemingway and Paul Swinton. Ben had been looking for a way to put together various FFM implementations in a simple to use tool that would allow practitioners to evaluate the utility of these models using their own data (and thus address point 2 above). Mladen quickly suggested the hard-hat package framework would be perfect for this, and that it would also allow us to create a more general modelling framework for sport scientists. Shortly the idea came very quickly to life and the package was in early development. The current thinking is that the package has a number of 'qualities', including
+
+* Expandable - When new models arise and old models fall
+* Timeless - Doesn't lose utility if a single model or implementation needs to be thrown away
+* Simple to use - Single line methods to fit even complex models, intuitive control structures
+* Open-Source - Researchers and practitioners can contribute to the project and provide their own models for rapid validation and testing
+
+
+Researchers need to meet practitioners half way, particularly when practitioner data may offer significant chances for rapid and community validation of new and existing models, in turn clearing out the 'junk' and making room for the 'potentially useful'.
