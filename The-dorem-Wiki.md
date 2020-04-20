@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the 'dorem' R-Package wiki! This wiki will house some of the underlying theory, rationale and methods within the construction of the 'dorem' (**DO**se-**RE**sponse **M**odelling) R package.
+Welcome to the 'dorem' R-Package wiki! This wiki will house some of the long-form content including underlying theory, rationale and description of methods used within the construction of the 'dorem' (**DO**se-**RE**sponse **M**odelling) R package.
 
 # Background
 
