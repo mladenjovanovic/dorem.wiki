@@ -18,4 +18,4 @@ Initially, the idea for an R package to assist with fitting and evaluating Fitne
 * Open-Source - Researchers and practitioners can contribute to the project and provide their own models for rapid validation and testing
 
 
-Researchers need to meet practitioners half way, particularly when practitioner data may offer significant chances for rapid and community validation of new and existing models, in turn clearing out the 'junk' and making room for the 'potentially useful'.
+Researchers need to meet practitioners half way, particularly when practitioner data may offer significant chances for rapid and community validation of new and existing models, in turn clearing out the 'junk' and making room for the 'potentially useful'. This is fundamentally what this package aims to achieve.
